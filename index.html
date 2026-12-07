@@ -17,11 +17,10 @@
 <meta name="description" content="The latest news and events taking place in the town of Clarence, New York.">
 <link rel="canonical" href="https://clarencetoday.com/">
 <meta name="robots" content="index, follow">
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" type="image/png" href="favicon.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
-<!-- Open Graph -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Clarence Today">
 <meta property="og:title" content="Clarence Today — Local News for Clarence, NY">
@@ -32,13 +31,10 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Clarence Today: your weekly look at what's happening in town">
 
-<!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Clarence Today — Local News for Clarence, NY">
 <meta name="twitter:description" content="The latest news and events taking place in the town of Clarence, New York.">
 <meta name="twitter:image" content="https://clarencetoday.com/og-image.jpg">
-
-<!-- Structured data -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -55,259 +51,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --paper: #f1ede2;
-    --paper-dark: #e7e1d1;
-    --ink: #24241f;
-    --ink-soft: #52514a;
-    --masthead: #2b3a2a;
-    --masthead-2: #3d4f3a;
-    --brick: #a63d2f;
-    --gold: #b6862c;
-    --rule: #c9c2ab;
-    --card: #fbf9f3;
-  }
-  *{box-sizing:border-box;}
-  html{scroll-behavior:smooth;}
-  body{
-    margin:0;
-    background:var(--paper);
-    color:var(--ink);
-    font-family:'Source Serif 4', Georgia, serif;
-    line-height:1.55;
-  }
-  a{color:inherit;}
-  .wrap{max-width:960px;margin:0 auto;padding:0 24px;}
-
-  /* Masthead */
-  .banner{
-    background:repeating-linear-gradient(45deg, var(--masthead) 0 2px, var(--masthead-2) 2px 4px);
-    color:#efe9d8;
-    font-family:'Inter',sans-serif;
-    font-size:11px;
-    letter-spacing:.14em;
-    text-transform:uppercase;
-    text-align:center;
-    padding:7px 12px;
-  }
-  header.masthead{
-    background:var(--paper);
-    border-bottom:5px solid var(--ink);
-    padding:38px 0 18px;
-  }
-  .masthead-top{
-    display:flex;
-    justify-content:space-between;
-    align-items:baseline;
-    font-family:'Inter',sans-serif;
-    font-size:11px;
-    letter-spacing:.08em;
-    text-transform:uppercase;
-    color:var(--ink-soft);
-    border-bottom:1px solid var(--rule);
-    padding-bottom:10px;
-    margin-bottom:18px;
-  }
-  h1.title{
-    font-family:'Fraunces', serif;
-    font-weight:700;
-    font-size:clamp(48px, 9vw, 92px);
-    text-align:center;
-    margin:0;
-    letter-spacing:-.01em;
-    color:var(--ink);
-  }
-  .tagline{
-    text-align:center;
-    font-family:'Inter',sans-serif;
-    font-size:13px;
-    letter-spacing:.05em;
-    color:var(--ink-soft);
-    margin-top:6px;
-  }
-  .subscribe-link{
-    font-family:'Inter',sans-serif;
-    font-size:11px;
-    font-weight:700;
-    letter-spacing:.08em;
-    text-transform:uppercase;
-    color:#efe9d8;
-    background:var(--brick);
-    text-decoration:none;
-    padding:7px 14px;
-    border:1px solid var(--brick);
-  }
-  .subscribe-link:hover{
-    background:transparent;
-    color:var(--brick);
-  }
-  .rule-triple{
-    border:none;
-    border-top:3px double var(--ink);
-    margin:20px 0 0;
-  }
-
-  /* Nav / issue jump */
-  nav.issues{
-    font-family:'Inter',sans-serif;
-    font-size:12px;
-    letter-spacing:.06em;
-    text-transform:uppercase;
-    display:flex;
-    justify-content:center;
-    gap:28px;
-    flex-wrap:wrap;
-    padding:14px 0;
-    color:var(--ink-soft);
-  }
-  nav.issues a{text-decoration:none;border-bottom:1px solid transparent;padding-bottom:2px;}
-  nav.issues a:hover{border-color:var(--brick); color:var(--brick);}
-
-  /* Signup band */
-  .signup{
-    background:var(--masthead);
-    color:#efe9d8;
-    padding:34px 0 38px;
-    border-bottom:5px solid var(--ink);
-  }
-  .signup-inner{max-width:560px;margin:0 auto;padding:0 24px;text-align:center;}
-  .signup h2{
-    font-family:'Fraunces',serif;
-    font-weight:600;
-    font-size:clamp(24px,4vw,32px);
-    line-height:1.2;
-    text-wrap:balance;
-    margin:0 0 10px;
-  }
-  .signup p{
-    font-family:'Inter',sans-serif;
-    font-size:14px;
-    line-height:1.5;
-    margin:0 0 20px;
-    color:#d9d3bf;
-  }
-  .signup-form{min-height:56px;}
-
-  main{padding:20px 0 60px;}
-
-  .issue{
-    background:var(--card);
-    border:1px solid var(--rule);
-    margin-bottom:44px;
-    padding:32px clamp(20px,4vw,48px) 40px;
-  }
-  .issue-eyebrow{
-    display:flex;
-    align-items:center;
-    gap:14px;
-    font-family:'Inter',sans-serif;
-    font-size:11px;
-    letter-spacing:.1em;
-    text-transform:uppercase;
-    color:var(--brick);
-    margin-bottom:6px;
-  }
-  .issue-eyebrow::after{
-    content:"";
-    flex:1;
-    height:1px;
-    background:var(--rule);
-  }
-  .issue h2{
-    font-family:'Fraunces',serif;
-    font-size:clamp(26px,4vw,34px);
-    font-weight:600;
-    margin:0 0 4px;
-  }
-  .byline{
-    font-family:'Inter',sans-serif;
-    font-size:12px;
-    color:var(--ink-soft);
-    margin-bottom:22px;
-  }
-
-  .story{
-    padding:18px 0;
-    border-top:1px solid var(--rule);
-  }
-  .story:first-of-type{border-top:none; padding-top:6px;}
-  .story h3{
-    font-family:'Fraunces',serif;
-    font-weight:600;
-    font-size:20px;
-    margin:0 0 8px;
-  }
-  .story p{
-    margin:0 0 8px;
-    color:var(--ink);
-    font-size:16px;
-  }
-  .story a.read-more{
-    font-family:'Inter',sans-serif;
-    font-size:12px;
-    font-weight:600;
-    text-transform:uppercase;
-    letter-spacing:.04em;
-    color:var(--brick);
-    text-decoration:none;
-    border-bottom:1px solid var(--brick);
-  }
-
-  .section-label{
-    font-family:'Inter',sans-serif;
-    font-size:11px;
-    letter-spacing:.12em;
-    text-transform:uppercase;
-    color:var(--gold);
-    font-weight:700;
-    margin:26px 0 10px;
-  }
-  ul.events{list-style:none; margin:0; padding:0;}
-  ul.events li{
-    display:flex;
-    gap:14px;
-    padding:10px 0;
-    border-top:1px dotted var(--rule);
-    font-size:15px;
-  }
-  ul.events li:first-child{border-top:none;}
-  ul.events li .dot{color:var(--brick); font-family:'Fraunces',serif; font-weight:700;}
-  ul.events li a{color:var(--brick); text-decoration:none; border-bottom:1px solid currentColor;}
-
-  .issue-link{
-    display:inline-block;
-    margin-top:22px;
-    font-family:'Inter',sans-serif;
-    font-size:12px;
-    font-weight:600;
-    text-transform:uppercase;
-    letter-spacing:.05em;
-    color:var(--ink);
-    text-decoration:none;
-    border:1px solid var(--ink);
-    padding:9px 16px;
-  }
-  .issue-link:hover{background:var(--ink); color:var(--card);}
-
-  footer{
-    text-align:center;
-    font-family:'Inter',sans-serif;
-    font-size:12px;
-    color:var(--ink-soft);
-    padding:30px 0 50px;
-    border-top:1px solid var(--rule);
-  }
-  footer a{color:var(--brick); text-decoration:none;}
-
-  @media (max-width:600px){
-    nav.issues{gap:16px;}
-  }
-  .shop-ad{margin:8px auto 40px;max-width:420px;text-align:center;}
-  .shop-ad-label{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin:0 0 6px;}
-  .shop-ad a{display:block;border-bottom:none;line-height:0;}
-  .shop-ad img{width:100%;height:auto;display:block;border:1px solid var(--ink);}
-</style>
+<link rel="stylesheet" href="/style.css">
 </head>
 <body>
 
@@ -317,17 +61,17 @@
   <div class="wrap">
     <div class="masthead-top">
       <span>Vol. Local &amp; Free</span>
-      <a class="subscribe-link" href="https://clarencetoday.beehiiv.com/" target="_blank" rel="noopener">Subscribe for Free</a>
+      <a class="subscribe-link" href="#subscribe">Subscribe for Free</a>
     </div>
     <h1 class="title">Clarence Today</h1>
     <div class="tagline">News, happenings, and buzz from our neighborhood</div>
   </div>
   <div class="wrap"><hr class="rule-triple"></div>
   <nav class="issues wrap">
-    <a href="#issue-nov27">Nov 27</a>
-    <a href="#issue-nov20">Nov 20</a>
-    <a href="#issue-nov13">Nov 13</a>
-    <a href="archive.html">Full Archive →</a>
+    <a href="#issue-dec4">Latest</a>
+    <a href="#recent">Recent</a>
+    <a href="/archive.html">Archive</a>
+    <a href="#subscribe">Subscribe</a>
   </nav>
 </header>
 
@@ -341,183 +85,91 @@
   </div>
 </section>
 
-
 <main class="wrap">
 
-  <!-- NOV 27 ISSUE -->
-  <article class="issue" id="issue-nov27">
+<article class="issue" id="issue-dec4">
     <div class="issue-eyebrow">Latest Issue</div>
-    <h2>This Week in Clarence</h2>
-    <div class="byline">November 27, 2026</div>
-
+    <h2><a href="/issues/2026-12-04/">December 4, 2026</a></h2>
+    <div class="byline">This Week in Clarence</div>
     <div class="story">
-      <h3>Clarence High School mourns math teacher Jennifer Berndt</h3>
-      <p>The Clarence school community is mourning Jen Berndt, a longtime math teacher at Clarence High School and a CHS graduate herself, who passed suddenly on November 22nd. She began teaching at her alma mater in 1994, co-advised SADD for more than 25 years, and was named the Clarence Chamber’s Educator of the Year in 2025.</p>
-      <p>The district says calling hours are from noon to 3 PM on Monday, November 30th, followed by a Celebration of Life at 3 PM in the High School Auditorium, both open to anyone who wishes to honor her. High School periods 5 through 9 are canceled that day.</p>
-      <a class="read-more" href="https://www.clarenceschools.org/p/~board/headlines-amp-features-clarence-central-school-district-5535/post/a-loss-in-our-high-school-community-1795532860905" target="_blank" rel="noopener">Read the district’s announcement →</a>
-      <a class="read-more" href="https://www.clarenceschools.org/p/~board/headlines-amp-features-clarence-central-school-district-5535/post/public-comment-disabled-veterans-tax-exemption-1795445678459" target="_blank" rel="noopener">Earlier letter with support resources →</a>
+      <h3><a href="/issues/2026-12-04/#your-chance-to-weigh-in-on-the-future-of-clarence">Your chance to weigh in on the future of Clarence</a></h3>
+      <p>The Town Board will hold its annual public hearing on Clarence 2030, the town's comprehensive plan, on Wednesday, December 9th, at 10:15 AM at Town Hall. It's a significant document, and it speaks directly to concerns…</p>
     </div>
-
     <div class="story">
-      <h3>Sheridan Hill principal leaving to become superintendent of Bloomfield schools</h3>
-      <p>Jenna Arroyo, principal of Sheridan Hill Elementary for the past eight years, has been named superintendent of the Bloomfield Central School District, starting January 1st. Krista George will serve as interim principal for the rest of the school year, with a permanent search to follow.</p>
-      <a class="read-more" href="https://www.bloomfieldcsd.org/index.php?articleID=97044024&amp;pageID=smartSiteFeed&amp;psqFeed=true" target="_blank" rel="noopener">See Bloomfield’s announcement →</a>
-      <a class="read-more" href="https://www.clarenceschools.org/p/~board/headlines-amp-features-clarence-central-school-district-5535/post/update-from-clarence-csd-november-13-2026-1795196023615" target="_blank" rel="noopener">Read the district’s update →</a>
+      <h3><a href="/issues/2026-12-04/#a-former-house-of-the-week-sells-for-1-05-million">A former House of the Week sells for $1.05 million</a></h3>
+      <p>Remember 5055 Old Goodrich Road, our House of the Week back on October 2nd, listed at $999,900? It has sold for $1,050,000, which WBEN counts as Clarence's 43rd $1 million-plus sale of 2026. The four-bedroom house sits…</p>
     </div>
-
     <div class="story">
-      <h3>“Clarence Quilt” mural finished on Main Street</h3>
-      <p>Buffalo artist Ali Price of ALiWAY Designs has finished the “Clarence Quilt,” a quilt-pattern mural on Stephen Development’s Park Slope Plaza at Main and Hillcrest in Clarence Hollow. It was commissioned to reflect the history of Clarence and of the building, which started out as the Clarence Medical Center in the 1960s.</p>
-      <a class="read-more" href="https://aliwaydesigns.com/" target="_blank" rel="noopener">See more of Ali’s work →</a>
+      <h3><a href="/issues/2026-12-04/#a-9-11-song-comes-full-circle-at-clarence-high">A 9/11 song comes full circle at Clarence High</a></h3>
+      <p>Tim Lambert, a former Clarence student who now teaches chorus in the Rochester area, wrote "I Pray" after September 11, 2001, and recently came back to rehearse it with the Clarence High School Chorale, with his father…</p>
     </div>
-
     <div class="story">
-      <h3>Small Business Saturday: a stroll through Clarence Center</h3>
-      <p>On Small Business Saturday, November 28th, Clarence Center’s Meet in the Center merchants hosted a Small Business Stroll around the Four Corners (Goodrich and Clarence Center Roads) from 10 AM to 6 PM. A welcome tent offered free tote bags from 10 to noon, and local shops and restaurants had holiday specials.</p>
-      <a class="read-more" href="https://www.facebook.com/clarencechamberofcommerce/posts/november-28th-is-shop-small-business-saturday-stop-in-our-businesses-and-restaur/1167715955604604/" target="_blank" rel="noopener">More information →</a>
+      <h3><a href="/issues/2026-12-04/#help-us-find-clarences-best-christmas-lights">Help us find Clarence's best Christmas lights</a></h3>
+      <p>Christmas on the Corner on Strickler Road has been one of the area's favorite holiday light displays, but unfortunately it isn't running this year. You can relive it here. So we're asking you: what light displays around…</p>
     </div>
-
     <div class="story">
-      <h3>Quick hits</h3>
-      <p><strong>Kudos, CHS:</strong> Clarence High is the only school in New York State on ESPN’s 2026 Honor Roll for Special Olympics Unified Champion Schools. <a href="https://www.clarenceschools.org/p/~board/headlines-amp-features-clarence-central-school-district-5535/post/clarence-high-school-named-to-espn-honor-roll-for-inclusion" target="_blank" rel="noopener">More information →</a></p>
-      <p><strong>Kudos, Emma:</strong> Clarence junior forward Emma Payne is the 2026 All-Bee Girls Soccer Player of the Year, her second time winning it. She had a team-high 27 goals as the Red Devils won the Section VI Class AA title. <a href="https://www.beenews.com/amherst_bee/sports/clarence-s-payne-wins-player-of-the-year-honor-for-second-time-in-three-years/article_23a36e92-9e7e-469c-9b0f-6c891c687766.html" target="_blank" rel="noopener">Read the Bee’s story →</a></p>
-      <p><strong>Number 42:</strong> 6275 Kraus Road sold for $1.7 million, Clarence’s 42nd $1 million-plus sale of 2026. <a href="https://www.audacy.com/wben/news/local/clarence-scores-another-1-million-plus-home-sale" target="_blank" rel="noopener">WBEN report →</a> <a href="https://www.audacy.com/wben/news/business/clarence-east-aurora-notch-1-million-plus-home-sales" target="_blank" rel="noopener">Second report →</a></p>
-      <p><strong>Fire commissioner vote:</strong> Clarence Fire District No. 1 elects one commissioner to a five-year term on Tuesday, December 8th, 6 to 9 PM, at the Fire Hall, 10355 Main Street. <a href="https://www4.erie.gov/clarence/clarence/slideshow/legal-notice-annual-election-clarence-fire-district-12826" target="_blank" rel="noopener">More information →</a></p>
+      <h3><a href="/issues/2026-12-04/#whats-happening-in-lancaster">What’s happening in Lancaster?</a></h3>
+      <p>Want to know what’s going on in Lancaster? Scott's Lancaster Lowdown is a free Thursday-morning email covering Lancaster the way we cover Clarence: what's opening, what the town is deciding, and local events. Sign up…</p>
     </div>
-
-    <div class="section-label">Upcoming Events</div>
-    <ul class="events">
-      <li><span class="dot">•</span> <span><strong>Charity lunch and basket raffle for the Clarence Community and Akron-Newstead food pantries</strong> — Dec 5, 11am–3pm, Clarence Presbyterian Church. Bring nonperishables and toiletries. <a href="https://www.beenews.com/clarence_bee/news/community-charity-event-to-benefit-local-food-pantries/article_89ad67b4-a91f-4579-81ea-279970327f81.html" target="_blank" rel="noopener">Info</a></span></li>
-      <li><span class="dot">•</span> <span><strong>Clarence Chamber Holiday Luncheon</strong> — Dec 10, noon, Salvatore’s. $45; RSVP by Dec 3. <a href="https://clarencechamber.org/events/list/" target="_blank" rel="noopener">Info</a></span></li>
-    </ul>
-
-    <div class="section-label">House of the Week</div>
-    <p style="font-size:16px; margin:0 0 4px;"><a href="https://www.zillow.com/homedetails/4225-Thornwood-Ln-Williamsville-NY-14221/30313133_zpid/" target="_blank" rel="noopener" style="color:var(--brick); text-decoration:none; border-bottom:1px solid currentColor;">4225 Thornwood Lane</a> — 3 bed / 3 bath, $989,999</p>
-
-    <a class="issue-link" href="https://clarencetoday.beehiiv.com/" target="_blank" rel="noopener">Subscribe for free to the Clarence Today newsletter →</a>
+    <div class="story">
+      <h3><a href="/issues/2026-12-04/#clarence-gift-idea-for-the-holidays">Clarence gift idea for the holidays</a></h3>
+      <p>Still shopping for the holidays? Clarence Today shirts, hoodies and more make an easy gift for anyone who loves this town. Everything is made to order, so for US delivery by Christmas, order apparel by Thursday,…</p>
+    </div>
+    <a class="issue-link" href="/issues/2026-12-04/">Read the December 4, 2026 issue →</a>
   </article>
 
-  <!-- SHOP BANNER -->
   <aside class="shop-ad" aria-label="Clarence Today merchandise">
     <p class="shop-ad-label">Clarence Today Store</p>
     <a href="https://clarence-today-shop.fourthwall.com/?utm_source=clarencetoday.com&amp;utm_medium=banner&amp;utm_campaign=shop_banner" target="_blank" rel="noopener" onclick="try{gtag('event','shop_banner_click');}catch(e){}">
-      <img src="shop-banner.jpg" width="700" height="583" loading="lazy" alt="Show your Clarence pride! Clarence, New York hoodie, T-shirt and mug. Shop now.">
+      <img src="/shop-banner.jpg" width="700" height="583" loading="lazy" alt="Show your Clarence pride! Clarence, New York hoodie, T-shirt and mug. Shop now.">
     </a>
   </aside>
 
-  <!-- NOV 20 ISSUE -->
-  <article class="issue" id="issue-nov20">
-    <div class="issue-eyebrow">Previous Issue</div>
-    <h2>This Week in Clarence</h2>
-    <div class="byline">November 20, 2026</div>
-
-    <div class="story">
-      <h3>Gertie’s building sold to Santora’s Pizza owner, new concept planned for spring</h3>
-      <p>Gertie’s, the popular Clarence Center restaurant, closed this fall, and now the building has a new owner. Paul Santora, owner of Santora’s Pizza, has bought Gertie’s at 6010 Goodrich Road. He plans to launch a new dining concept there in the spring, though he hasn’t decided yet what it will be. The sale was first reported by Buffalo Business First (the story is behind a paywall).</p>
-      <a class="read-more" href="https://www.bizjournals.com/buffalo/news/2026/11/18/gerties-ownership-clarence-santoras-pizza.html" target="_blank" rel="noopener">Read their story →</a>
-    </div>
-
-    <div class="story">
-      <h3>Planning Board approves 50 apartments behind Samuel’s Grande Manor</h3>
-      <p>The Planning Board approved the development plan 6-0 on Wednesday night. The project is 50 units in a three-story building at the back of the property. Town staff said it’s the final board action before construction permits are issued, and the applicant’s attorney, Sean Hopkins, said they hope to break ground in early 2027.</p>
-      <p>The approval comes with 12 conditions, including dark-sky lighting and screened rooftop equipment. The school district had raised a concern about a nearby playground, and the developer agreed to meet with the district.</p>
-      <a class="read-more" href="https://www.youtube.com/watch?v=P_e8_IqZL_4&amp;t=1914s" target="_blank" rel="noopener">Watch the planning board discussion →</a>
-    </div>
-
-    <div class="story">
-      <h3>Town adopts tax exemption for disabled veterans</h3>
-      <p>After hearing from several veterans and their families, the Town Board voted 5-0 on Wednesday to adopt a town property-tax exemption for veterans who are permanently and totally disabled as a result of military service. It takes effect March 1st, 2027.</p>
-      <p>The Clarence School District is weighing a matching school-tax exemption. The school board expects to decide at its January 11th meeting, and the district’s public comment period is open through December 16th.</p>
-      <a class="read-more" href="https://www.youtube.com/watch?v=5gRvl4KijAw&amp;t=1756s" target="_blank" rel="noopener">Watch the town meeting →</a>
-      <a class="read-more" href="https://www.clarenceschools.org/p/~board/headlines-amp-features-clarence-central-school-district-5535/post/public-comment-code-of-conduct-1794921487692" target="_blank" rel="noopener">School district comment info →</a>
-    </div>
-
-    <div class="story">
-      <h3>Development roundup: Transit Road, Lapp Road, and Clarence Center Road</h3>
-      <p><strong>PB Investors, 5695 &amp; 5731 Transit Road:</strong> The Planning Board denied a concept plan to raise this already-approved project from 84 to 94 apartments. The developer asked for the denial: the site has no allowable density left, so a denial is the required step before seeking a variance from the Zoning Board of Appeals. If the ZBA grants it, the plan comes back to the Planning Board. <a href="https://www.youtube.com/watch?v=P_e8_IqZL_4&amp;t=1124s" target="_blank" rel="noopener">Watch the meeting →</a></p>
-      <p><strong>Lapp Road:</strong> The Town Board sent a proposed 9-lot subdivision on 36 vacant acres on the south side of Lapp Road, west of Heise Road, to the Planning Board for review. Four lots would be about 1.4 to 1.9 acres and five would be 5 acres or more. <a href="https://www.youtube.com/watch?v=5gRvl4KijAw&amp;t=3650s" target="_blank" rel="noopener">Watch the meeting →</a></p>
-      <p><strong>Clarence Center United Methodist Church, 9750 Clarence Center Road:</strong> The Planning Board approved splitting off a vacant lot of about 9.3 acres, which the church plans to sell to help pay for upkeep of its 30-year-old building. A church representative said a deed restriction will allow only single-family homes. <a href="https://www.youtube.com/watch?v=P_e8_IqZL_4&amp;t=257s" target="_blank" rel="noopener">Watch the meeting →</a></p>
-    </div>
-
-    <div class="story">
-      <h3>Clarence Center’s Gavin McCarthy making a push for the Sabres</h3>
-      <p>Gavin McCarthy, a 21-year-old defenseman who grew up in Clarence Center, is turning heads in his first full season with the Rochester Americans. The former Boston University captain, a Sabres third-round pick in 2023 (86th overall), has six points (one goal, five assists) in 13 games. With the Sabres’ third defensive pair struggling, a call-up wouldn’t be a surprise, though it may not be imminent.</p>
-      <a class="read-more" href="https://sabrenoise.com/clarence-native-making-strong-push-toward-buffalo-sabres-roster-spot-01m7tbw31kkq" target="_blank" rel="noopener">Read SabreNoise’s story →</a>
-      <a class="read-more" href="https://www.buffalohockeybeat.com/as-rookie-in-rochester-sabres-prospect-gavin-mccarthy-hitting-fighting-and-making-name-for-himself/" target="_blank" rel="noopener">Read Buffalo Hockey Beat’s story →</a>
-    </div>
-
-    <div class="story">
-      <h3>Quick hits</h3>
-      <p><strong>New on Transit Road:</strong> Elmstead Daytime Senior Care, an adult day program, has opened at 5965 Transit Road, Suite 500, in Clarence (East Amherst mailing address). It held its ribbon cutting on Tuesday, Nov 17. <a href="https://elmsteadcare.com/" target="_blank" rel="noopener">More information →</a></p>
-      <p><strong>Two more $1 million sales:</strong> 6155 Salt Road sold for $1.6 million and 5162 Kandefers Trail sold for $1,022,085. WBEN counts 40 Clarence sales over $1 million this year, about 35% of Erie County’s total. <a href="https://www.audacy.com/wben/news/local/what-a-surprise-another-1-million-plus-home-sale-in-clarence" target="_blank" rel="noopener">WBEN report →</a> <a href="https://www.audacy.com/wben/news/business/erie-county-s-1-million-plus-home-sales-hot-streak-continues" target="_blank" rel="noopener">Second report →</a></p>
-      <p><strong>Historical Society open house:</strong> The Historical Society’s holiday open house is Sunday, December 13th, 1 to 3 PM, at the Town Clubhouse on Main Street. <a href="https://www.youtube.com/watch?v=5gRvl4KijAw&amp;t=1438s" target="_blank" rel="noopener">Watch the announcement →</a></p>
-      <p><strong>Thanksgiving week:</strong> There was no school November 25th through 27th (<a href="https://www.clarenceschools.org/view-all-events" target="_blank" rel="noopener">district calendar</a>). Brush pickup ends November 25th (<a href="https://www4.erie.gov/clarence/clarence/slideshow/fall-leaf-pick-2026" target="_blank" rel="noopener">details</a>). Roll Road is down to one lane between Transit and Goodrich, 8 AM to 4 PM, until about November 27th (<a href="https://www4.erie.gov/clarence/clarence/news/roll-road-single-lane-road-restriction" target="_blank" rel="noopener">details</a>).</p>
-    </div>
-
-    <div class="section-label">Upcoming Events</div>
-    <ul class="events">
-      <li><span class="dot">•</span> <span><strong>Breakfast with Santa</strong> — Dec 6, 9am, Clarence Town Park Clubhouse. <a href="https://clarencechamber.org/event/town-of-clarence-youth-bureau-breakfast-with-santa/" target="_blank" rel="noopener">Info</a></span></li>
-      <li><span class="dot">•</span> <span><strong>A Study in Sherlock</strong> — Dec 7, Clarence Library. <a href="https://sites.google.com/view/clarence-public-library-adult-/home?pli=1&amp;authuser=0" target="_blank" rel="noopener">Info</a></span></li>
-      <li><span class="dot">•</span> <span><strong>Historical Society Holiday Open House</strong> — Dec 13, 1–3pm, Town Clubhouse on Main Street. <a href="https://www.youtube.com/watch?v=5gRvl4KijAw&amp;t=1438s" target="_blank" rel="noopener">Info</a></span></li>
-      <li><span class="dot">•</span> <span><strong>Christmas Party and Tree Lighting Ceremony</strong> — Dec 14, 6pm, The Brick Hall. <a href="https://www.clarencehollowassociation.org/events" target="_blank" rel="noopener">Info</a></span></li>
+  <section class="issue" id="recent">
+    <h2 class="section-hed">Recent issues</h2>
+    <p class="section-intro">Each issue has its own page. The full list is in the <a href="/archive.html">archive</a>.</p>
+    <ul class="recent-list">
+    <li id="issue-nov27">
+      <a class="issue-date" href="/issues/2026-11-27/">November 27, 2026</a>
+      <p class="issue-heads">Clarence High School mourns math teacher Jennifer Berndt · Sheridan Hill principal leaving to become superintendent of Bloomfield schools · “Clarence Quilt” mural finished on Main Street</p>
+    </li>
+    <li id="issue-nov20">
+      <a class="issue-date" href="/issues/2026-11-20/">November 20, 2026</a>
+      <p class="issue-heads">Gertie’s building sold to Santora’s Pizza owner, new concept planned for spring · Planning Board approves 50 apartments behind Samuel’s Grande Manor · Town adopts tax exemption for disabled veterans</p>
+    </li>
+    <li id="issue-nov13">
+      <a class="issue-date" href="/issues/2026-11-13/">November 13, 2026</a>
+      <p class="issue-heads">How do salaries in Clarence Schools compare to other districts? · Defense attorneys claim Clarence man “accidentally” shot and killed his wife · Two State Troopers injured after crashing into tree on Main Street</p>
+    </li>
+    <li id="issue-nov6">
+      <a class="issue-date" href="/issues/2026-11-06/">November 6, 2026</a>
+      <p class="issue-heads">Town adopts 2027 budget of $32.76 million · Clarence soccer wins Section VI Championship · Quarry blasts lead to complaints</p>
+    </li>
+    <li id="issue-oct30">
+      <a class="issue-date" href="/issues/2026-10-30/">October 30, 2026</a>
+      <p class="issue-heads">Video game controller company opening retail showroom on Transit Road · Town continuing push for state criminal justice reforms related to juvenile theft · Clarence football advances to playoffs, faces Grand Island</p>
+    </li>
+    <li id="issue-oct23">
+      <a class="issue-date" href="/issues/2026-10-23/">October 23, 2026</a>
+      <p class="issue-heads">House in The Hollow nominated for National Register of Historic Places · Casilio discusses request to State regarding juvenile offenders · Clarence home sells for over $2 million</p>
+    </li>
+    <li id="issue-oct16">
+      <a class="issue-date" href="/issues/2026-10-16/">October 16, 2026</a>
+      <p class="issue-heads">Election Day is November 3rd · Inside Clarence's Antique Corridor · Town Board urges NY state to change laws regarding juvenile offenders</p>
+    </li>
+    <li id="issue-oct9">
+      <a class="issue-date" href="/issues/2026-10-09/">October 9, 2026</a>
+      <p class="issue-heads">Clarence tax rates not increasing for 2027 · Fire at home on Shimerville Road · Gertie's restaurant in Clarence Center appears to be closed</p>
+    </li>
     </ul>
+    <a class="issue-link" href="/archive.html">Full archive →</a>
+  </section>
 
-    <div class="section-label">House of the Week</div>
-    <p style="font-size:16px; margin:0 0 4px;"><a href="https://www.zillow.com/homedetails/10357-Tillman-Rd-Clarence-NY-14031/30313790_zpid/" target="_blank" rel="noopener" style="color:var(--brick); text-decoration:none; border-bottom:1px solid currentColor;">10357 Tillman Road</a> — 4 bed / 3 bath, $729,900</p>
-
-    <a class="issue-link" href="https://clarencetoday.beehiiv.com/" target="_blank" rel="noopener">Subscribe for free to the Clarence Today newsletter →</a>
-  </article>
-
-  <!-- NOV 13 ISSUE -->
-  <article class="issue" id="issue-nov13">
-    <div class="issue-eyebrow">Previous Issue</div>
-    <h2>This Week in Clarence</h2>
-    <div class="byline">November 13, 2026</div>
-
-    <div class="story">
-      <h3>How do salaries in Clarence Schools compare to other districts?</h3>
-      <p>The Empire Center released “Educator Pay 2026” this week, comparing school salaries across New York. Statewide, 114 school employees are paid over $300,000, the average full-time employee earns $99,652, and the highest-paid school employee makes $437,000. Averages for Clarence employees are well below the state average, and our superintendent’s salary is less than that of 17 other superintendents in Western New York. Individual school employee salaries are public record.</p>
-      <a class="read-more" href="https://www.empirecenter.org/publications/educator-pay-2026-western-new-york/" target="_blank" rel="noopener">Read the full analysis →</a>
-      <a class="read-more" href="https://seethroughny.net/payrolls/433844653" target="_blank" rel="noopener">Look up salaries →</a>
-    </div>
-
-    <div class="story">
-      <h3>Defense attorneys claim Clarence man “accidentally” shot and killed his wife</h3>
-      <p>Michael Brown of Clarence was indicted on June 18th in the death of his wife. This week, his attorneys claimed the shooting was accidental. They also claim Brown was too intoxicated to speak voluntarily with investigators or to waive his Miranda rights. The next court date is scheduled for January.</p>
-      <a class="read-more" href="https://www4.erie.gov/da/press/clarence-man-indicted-killing-his-wife" target="_blank" rel="noopener">Read the initial reporting →</a>
-    </div>
-
-    <div class="story">
-      <h3>Two State Troopers injured after crashing into tree on Main Street</h3>
-      <p>Two New York State troopers crashed their patrol car into a tree on Main Street in Clarence on Tuesday. They swerved to avoid a deer that had run into the road. Both troopers’ injuries were minor.</p>
-      <a class="read-more" href="https://www.wgrz.com/article/news/local/nysp-two-troopers-injured-after-crashing-into-tree-tuesday-morning/71-e84e413c-562d-4015-bf40-7975d0e2babc" target="_blank" rel="noopener">Read more →</a>
-    </div>
-
-    <div class="story">
-      <h3>Two residential developments to be discussed at the next Planning Board meeting</h3>
-      <p>The agenda for the November 18th Planning Board meeting includes two residential developments. The first is a proposed apartment building behind Samuel’s Grande Manor, where developers are seeking final approval. The second is a request from PB Investors LLC to increase the residential density of an already approved project.</p>
-      <a class="read-more" href="https://hoodline.com/2026/11/clarence-weighs-50-unit-15m-apartment-plan-behind-samuel-s-grande-manor/" target="_blank" rel="noopener">Read about the apartment plan →</a>
-      <a class="read-more" href="https://www4.erie.gov/clarence/sites/www4.erie.gov.clarence/files/2026-11/pbm-agenda-11-18-26.pdf" target="_blank" rel="noopener">See the agenda →</a>
-    </div>
-
-    <div class="section-label">Upcoming Events</div>
-    <ul class="events">
-      <li><span class="dot">•</span> <span><strong>Breakfast with Santa</strong> — Dec 6, 9am, Clarence Town Park Clubhouse. <a href="https://clarencechamber.org/event/town-of-clarence-youth-bureau-breakfast-with-santa/" target="_blank" rel="noopener">Info</a></span></li>
-      <li><span class="dot">•</span> <span><strong>A Study in Sherlock</strong> — Dec 7, Clarence Library. <a href="https://sites.google.com/view/clarence-public-library-adult-/home?pli=1&amp;authuser=0" target="_blank" rel="noopener">Info</a></span></li>
-      <li><span class="dot">•</span> <span><strong>Christmas Party and Tree Lighting Ceremony</strong> — Dec 14, 6pm, The Brick Hall. <a href="https://www.clarencehollowassociation.org/events" target="_blank" rel="noopener">Info</a></span></li>
-    </ul>
-
-    <div class="section-label">House of the Week</div>
-    <p style="font-size:16px; margin:0 0 4px;"><a href="https://www.zillow.com/homedetails/6100-Railroad-St-Clarence-Center-NY-14032/30308924_zpid/" target="_blank" rel="noopener" style="color:var(--brick); text-decoration:none; border-bottom:1px solid currentColor;">6100 Railroad Street</a> — 3 bed / 3 bath, $789,900</p>
-
-    <a class="issue-link" href="https://clarencetoday.beehiiv.com/" target="_blank" rel="noopener">Subscribe for free to the Clarence Today newsletter →</a>
-  </article>
-
-  </main>
+</main>
 
 <footer class="wrap">
   <p>Clarence Today — the latest news and events taking place in the town of Clarence, New York.</p>
-  <p>Read every issue and subscribe at <a href="https://clarencetoday.beehiiv.com/" target="_blank" rel="noopener">clarencetoday.beehiiv.com</a></p>
+  <p><a href="/">Home</a> · <a href="/archive.html">Archive</a> · <a href="#subscribe">Subscribe</a></p>
 </footer>
 
 </body>
