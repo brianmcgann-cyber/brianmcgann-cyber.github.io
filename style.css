@@ -320,6 +320,48 @@
   }
   .story h3 a{text-decoration:none;color:inherit;}
   .story h3 a:hover{color:var(--brick);}
+
+  h1.guide-title{
+    font-size:clamp(36px, 7.2vw, 68px);
+    line-height:1.05;
+    text-wrap:balance;
+  }
+  .guide-body h2,
+  .guide-body .story{scroll-margin-top:18px;}
+  .guide-body a:not(.issue-link){color:var(--brick);}
+  .guide-body .story p{font-size:17px;}
+  .guide-toc{margin:4px 0 8px;}
+  .guide-toc ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:8px 28px;
+    font-family:'Inter',sans-serif;
+    font-size:14px;
+  }
+  .guide-list{
+    margin:8px 0 12px;
+    padding-left:1.2em;
+  }
+  .guide-list li{
+    margin:0 0 6px;
+    font-size:17px;
+  }
+  .guide-sources{
+    margin:8px 0 0;
+    padding-left:1.2em;
+    font-family:'Inter',sans-serif;
+    font-size:14px;
+    line-height:1.5;
+  }
+  .guide-sources li{margin:0 0 6px;}
+  .guide-callout{margin-bottom:28px;padding-bottom:28px;}
+  .guide-callout p{font-size:17px;margin:0 0 4px;}
+  @media (max-width:600px){
+    .guide-toc ul{grid-template-columns:1fr;}
+  }
   .issue h2 a{text-decoration:none;color:inherit;}
   .issue h2 a:hover{color:var(--brick);}
   .follow-line{margin:8px 0 0;font-size:16px;}
